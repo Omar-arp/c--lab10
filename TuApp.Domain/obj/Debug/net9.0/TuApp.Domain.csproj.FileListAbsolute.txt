@@ -1,0 +1,12 @@
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\bin\Debug\net9.0\TuApp.Domain.deps.json
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\bin\Debug\net9.0\TuApp.Domain.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\bin\Debug\net9.0\TuApp.Domain.pdb
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.AssemblyInfoInputs.cache
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.AssemblyInfo.cs
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\refint\TuApp.Domain.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.pdb
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\ref\TuApp.Domain.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Domain\obj\Debug\net9.0\TuApp.Domain.csproj.AssemblyReference.cache

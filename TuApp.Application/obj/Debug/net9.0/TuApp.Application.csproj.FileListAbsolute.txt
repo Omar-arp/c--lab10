@@ -1,0 +1,12 @@
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\bin\Debug\net9.0\TuApp.Application.deps.json
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\bin\Debug\net9.0\TuApp.Application.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\bin\Debug\net9.0\TuApp.Application.pdb
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.AssemblyInfoInputs.cache
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.AssemblyInfo.cs
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\refint\TuApp.Application.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.pdb
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\ref\TuApp.Application.dll
+C:\Users\p-omar\Desktop\Paul-Delg\PaulDelgado-Sem10\TuApp.Application\obj\Debug\net9.0\TuApp.Application.csproj.AssemblyReference.cache

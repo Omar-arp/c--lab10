@@ -1,0 +1,6 @@
+@PaulDelgado_Sem10_HostAddress = http://localhost:5121
+
+GET {{PaulDelgado_Sem10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
